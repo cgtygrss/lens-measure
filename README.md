@@ -1,12 +1,26 @@
-# 📐 Object Measurer
+<img src="docs/portfolio-cover.webp" alt="Concept illustration for Lens Measure" width="180" align="right" />
 
-**Measure real-world objects using your phone camera.**
+# Lens Measure
 
-A mobile app that lets you measure objects by pointing your camera at them. Uses a hybrid processing model:
-- **Real-Time Mode** — On-device OpenCV for quick estimates (~30fps)
-- **Photo Mode** — Server-side full pipeline for precise measurements (±2mm)
+Measure real-world objects with a phone camera, combining on-device computer vision with server-side photo analysis.
 
----
+**React Native · Expo · OpenCV · FastAPI · PostgreSQL**
+
+<br clear="all" />
+
+## Experience
+
+- Camera-based measurements with a calibration reference.
+- Live measurement and photo-upload workflows.
+- A FastAPI backend for image processing, accounts and measurement history.
+- A mobile interface for camera capture, saved measurements and profile settings.
+
+Clone the project before following the component setup below.
+
+```sh
+git clone https://github.com/cgtygrss/lens-measure.git
+cd lens-measure
+```
 
 ## Architecture
 
@@ -41,7 +55,7 @@ A mobile app that lets you measure objects by pointing your camera at them. Uses
 ## Project Structure
 
 ```
-object-measurer/
+lens-measure/
 ├── backend/                  # FastAPI backend
 │   ├── app/
 │   │   ├── auth/             # Authentication (JWT)
@@ -63,8 +77,7 @@ object-measurer/
 │   ├── store/index.ts        # Zustand state
 │   └── constants/theme.ts    # Design tokens
 │
-├── Logic/                    # Original university project
-└── Images/                   # Sample test images
+└── README.md                 # Project guide
 ```
 
 ---
