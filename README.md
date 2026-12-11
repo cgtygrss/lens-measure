@@ -1,12 +1,8 @@
-<img src="docs/portfolio-cover.webp" alt="Concept illustration for Lens Measure" width="180" align="right" />
-
 # Lens Measure
 
 Measure real-world objects with a phone camera, combining on-device computer vision with server-side photo analysis.
 
 **React Native · Expo · OpenCV · FastAPI · PostgreSQL**
-
-<br clear="all" />
 
 ## Experience
 
